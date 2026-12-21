@@ -22,7 +22,7 @@ Inputs are monthly income, loan amount, tenure (months), credit score, existing 
 2. **Score** - `scoring.py`: `score_application(data)` loads the model once and applies the decision thresholds.
 3. **API** - `api.py`: FastAPI with a Pydantic-validated `POST /score` that calls `score_application`. Run `uvicorn api:app --port 8000`. In Postman, 120000, 200000, 36, 780, 5000 returns Approve and 22000, 400000, 12, 450, 9000 returns Reject (`loan_risk_api.postman_collection.json`; a Newman run passed 2 requests and 4 assertions). Screenshot to save: `api_postman_test.png`.
 4. **App** - `app.py`: Streamlit form with the five inputs. If `API_URL` is set it posts to `/score` with `requests.post`, otherwise it calls `score_application` directly. It shows `st.success`, `st.warning` or `st.error` plus the probability.
-5. **Deploy** - push `scoring.py`, `app.py`, `api.py`, `loan_model.joblib` and `requirements.txt` to the public repo `loan_risk_app`, then deploy `app.py` on Streamlit Community Cloud (free plan). `requirements.txt` has no `fastapi` or `uvicorn` because the deployed app calls `score_application` directly; `scikit-learn` is pinned to the version used for training.
+5. **Deploy** - push `scoring.py`, `app.py`, `api.py`, `loan_model.joblib` and `requirements.txt` to the public repo `loan_risk_app`, then deploy `app.py` on Streamlit Community Cloud (free plan). `requirements.txt` does not list `fastapi` or `uvicorn` because the deployed app calls `score_application` directly (current Streamlit versions install `uvicorn` themselves as one of their own dependencies, so it can still appear in `pip list`; `fastapi` does not); `scikit-learn` is pinned to the version used for training.
 
 ## Run locally
 ```bash
