@@ -25,4 +25,3 @@ pip install -r requirements.txt
 jupyter notebook recharge_churn_deploy.ipynb     # Restart & Run All
 ```
 
-No API key or secrets are needed. Submit this folder as the GitHub repository `recharge_churn_batch` (notebook + `churn_batch_scores.csv`).
