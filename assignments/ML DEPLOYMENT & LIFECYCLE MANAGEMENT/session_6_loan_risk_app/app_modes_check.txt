@@ -1,0 +1,18 @@
+Streamlit app: API_URL unset (direct) vs API_URL set (through the running /score API)
+
+Approve case (120000, 200000, 36, 780, 5000)
+  without API_URL: ('st.success', 'Decision: Approve (default probability 0.024)')
+  with API_URL:    ('st.success', 'Decision: Approve (default probability 0.024)')
+  same result: True 
+
+Review case  (45000, 250000, 36, 600, 6000)
+  without API_URL: ('st.warning', 'Decision: Review (default probability 0.344)')
+  with API_URL:    ('st.warning', 'Decision: Review (default probability 0.344)')
+  same result: True 
+
+Reject case  (22000, 400000, 12, 450, 9000)
+  without API_URL: ('st.error', 'Decision: Reject (default probability 0.940)')
+  with API_URL:    ('st.error', 'Decision: Reject (default probability 0.940)')
+  same result: True 
+
+All three applications give the same result with and without the API

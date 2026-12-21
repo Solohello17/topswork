@@ -1,0 +1,107 @@
+{
+  "info": {
+    "name": "loan_risk_api",
+    "description": "Run first: uvicorn api:app --port 8000",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "POST /score (120000, 200000, 36, 780, 5000 -> Approve)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"decision is Approve\", function () {",
+              "    pm.expect(pm.response.json().decision).to.eql(\"Approve\");",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"monthly_income_inr\": 120000,\n  \"loan_amount_inr\": 200000,\n  \"tenure_months\": 36,\n  \"credit_score\": 780,\n  \"existing_emi_inr\": 5000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/score",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "score"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /score (22000, 400000, 12, 450, 9000 -> Reject)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"decision is Reject\", function () {",
+              "    pm.expect(pm.response.json().decision).to.eql(\"Reject\");",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"monthly_income_inr\": 22000,\n  \"loan_amount_inr\": 400000,\n  \"tenure_months\": 12,\n  \"credit_score\": 450,\n  \"existing_emi_inr\": 9000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/score",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "score"
+          ]
+        }
+      }
+    }
+  ]
+}

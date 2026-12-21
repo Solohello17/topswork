@@ -1,0 +1,28 @@
+PASS: GET /health returns 200
+PASS: GET /health body
+POST /predict -> 200 {'model_version': 'v1', 'predicted_price_inr': 51398}
+PASS: valid input returns 200
+PASS: response has predicted_price_inr (int rupees) and model_version
+  missing field: 400 {'error': 'missing field: engine_cc'}
+PASS: /predict rejects missing field with 400
+  non-numeric value: 400 {'error': 'km_driven must be a number'}
+PASS: /predict rejects non-numeric value with 400
+  age_years above 30: 400 {'error': 'age_years must be between 0 and 30'}
+PASS: /predict rejects age_years above 30 with 400
+  age_years below 0: 400 {'error': 'age_years must be between 0 and 30'}
+PASS: /predict rejects age_years below 0 with 400
+  negative km_driven: 400 {'error': 'km_driven must not be negative'}
+PASS: /predict rejects negative km_driven with 400
+  body that is not JSON: 400 {'error': 'request body must be valid JSON'}
+PASS: /predict rejects a body that is not JSON with 400
+PASS: valid input still returns 200 after the bad requests
+POST /predict_batch -> 200 {'model_version': 'v1', 'predicted_prices_inr': [51398, 16153, 134719]}
+PASS: /predict_batch with 3 listings returns 200
+  batch: [51398, 16153, 134719] | separate /predict: [51398, 16153, 134719]
+PASS: batch result equals three separate /predict results, same order
+PASS: /predict_batch rejects an empty list with 400
+PASS: /predict_batch rejects 101 items with 400
+PASS: /predict_batch accepts exactly 100 items
+PASS: /predict_batch rejects a list with one bad item with 400
+
+All 17 checks passed
