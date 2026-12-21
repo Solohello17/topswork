@@ -1,0 +1,6 @@
+term,coefficient,change_in_monthly_units_per_extra_unit,interpretation
+intercept,43.73846744090724,,Baseline monthly_units when every feature is 0 (not a real flat)
+flat_area_sqft,0.11913608532669506,0.11913608532669506,"One extra flat_area_sqft changes monthly_units by +0.119, other features held fixed"
+carpet_area_sqft,-0.006729951375694573,-0.006729951375694573,"One extra carpet_area_sqft changes monthly_units by -0.007, other features held fixed"
+occupants,14.804165117995975,14.804165117995975,"One extra occupants changes monthly_units by +14.804, other features held fixed"
+ac_count,18.975204070893426,18.975204070893426,"One extra ac_count changes monthly_units by +18.975, other features held fixed"

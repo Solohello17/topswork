@@ -1,0 +1,15 @@
+feature,correlation,corr_abs_gt_0.1,rfe_top5,forest_importance,forest_above_mean,methods_agreeing
+km_driven,-0.6315,True,False,0.1403,True,2
+age_years,-0.7074,True,True,0.4849,True,3
+condition_grade,0.156,True,False,0.0406,False,1
+brand_Bajaj,-0.0728,False,False,0.0022,False,0
+brand_Hero,-0.1488,True,True,0.0039,False,2
+brand_Honda,0.0169,False,False,0.0042,False,0
+brand_Royal Enfield,0.4158,True,True,0.2013,True,3
+brand_TVS,-0.1705,True,False,0.0029,False,1
+fuel_Electric,0.2669,True,True,0.0527,False,2
+fuel_Petrol,-0.2669,True,True,0.0535,False,2
+city_Ahmedabad,-0.1627,True,False,0.0032,False,1
+city_Rajkot,0.1368,True,False,0.0035,False,1
+city_Surat,0.0238,False,False,0.0031,False,0
+city_Vadodara,0.0116,False,False,0.0037,False,0

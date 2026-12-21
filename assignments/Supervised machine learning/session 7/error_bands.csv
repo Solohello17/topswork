@@ -1,0 +1,5 @@
+item,count,percentage
+Under 10 units,31.0,34.44
+10 to 25 units,34.0,37.78
+Over 25 units,25.0,27.78
+RMSE as % of mean monthly_units (test),,8.69
