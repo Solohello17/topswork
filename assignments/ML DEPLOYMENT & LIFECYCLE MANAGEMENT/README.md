@@ -4,7 +4,7 @@ Module assignment: six sessions, one folder each.
 
 | # | Topic | Folder | Status |
 |---|---|---|---|
-| 1 | Introduction to ML Deployment | `session_1_intro_to_ml_deployment/` | Pending |
+| 1 | Introduction to ML Deployment | `session_1_recharge_churn_batch/` | Done (run, outputs saved) |
 | 2 | Saving & Loading Models | `session_2_saving_loading_models/` | Pending |
 | 3 | Flask Prediction API | `session_3_flask_prediction_api/` | Pending |
 | 4 | FastAPI + Postman Testing | `session_4_fastapi_postman/` | Pending |
