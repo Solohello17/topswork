@@ -11,5 +11,5 @@
 - [ ] `direct_outputs.txt`
 - [x] `kirana_chain.ipynb` (task 2 done; tasks 3-4 will extend it)
 - [x] `prompt_preview.txt`
-- [ ] `chain_outputs.txt`
+- [ ] `chain_outputs.txt` (notebook cells written; run with your key to generate)
 - [ ] `kirana_labels.csv`
