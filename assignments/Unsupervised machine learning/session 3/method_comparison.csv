@@ -1,0 +1,9 @@
+true_group,method,label_0,label_1,label_2,label_-1
+-1,K-Means,54,40,56,
+0,K-Means,0,150,0,
+1,K-Means,0,0,100,
+2,K-Means,77,0,123,
+-1,DBSCAN,7,7,36,100.0
+0,DBSCAN,150,0,0,0.0
+1,DBSCAN,0,100,0,0.0
+2,DBSCAN,0,0,200,0.0

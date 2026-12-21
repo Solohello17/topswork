@@ -1,0 +1,6 @@
+linkage,metric,cluster_sizes
+single,euclidean,"[36, 1, 1]"
+complete,euclidean,"[36, 1, 1]"
+average,euclidean,"[36, 1, 1]"
+ward,euclidean,"[36, 1, 1]"
+average,cityblock,"[36, 1, 1]"
