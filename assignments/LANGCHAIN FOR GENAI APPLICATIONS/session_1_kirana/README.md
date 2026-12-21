@@ -7,7 +7,7 @@
 4. Extend into a two-step chain: description (max 20 words) then a 3-line shelf label. Run on 8 products (5 + 3 new), save `kirana_labels.csv` (product_name, description, shelf_label, description_word_count), print how many of 8 stayed within 20 words. Restart & Run All, then commit. Never commit the API key.
 
 ## Files to produce
-- [ ] `kirana_direct_call.py`
+- [x] `kirana_direct_call.py` (written; run it to generate `direct_outputs.txt`)
 - [ ] `direct_outputs.txt`
 - [ ] `kirana_chain.ipynb`
 - [ ] `prompt_preview.txt`
