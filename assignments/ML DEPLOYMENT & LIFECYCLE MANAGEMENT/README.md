@@ -1,6 +1,6 @@
 # ML Deployment & Lifecycle Management
 
-Module assignment: six sessions, one folder each.
+Module assignment: six sessions. Session 1 and Session 6 have their own folders; Sessions 2 to 5 share one.
 
 | # | Topic | Folder | Status |
 |---|---|---|---|
