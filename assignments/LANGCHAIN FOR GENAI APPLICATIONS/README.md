@@ -6,7 +6,7 @@ Module assignment (due Dec 22, 2026). Each session has its own folder.
 |---|---|---|---|
 | 1 | Introduction to LangChain - Why & What | `session_1_kirana/` | Pending |
 | 2 | Agents, Tools & Memory | `session_2_society/` | Pending |
-| 3 | Build Simple Chatbot | `session_3_simple_chatbot/` | Pending |
+| 3 | Build Simple Chatbot | `session_3_helpdesk/` | Pending |
 | 4 | Memory + Custom Tool Integration | `session_4_memory_custom_tool/` | Pending |
 | 5 | Vector DB, RAG Intro & Streamlit Chatbot | `session_5_vectordb_rag_streamlit/` | Pending |
 
