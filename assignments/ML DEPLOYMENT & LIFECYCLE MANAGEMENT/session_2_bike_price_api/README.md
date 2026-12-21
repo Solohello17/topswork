@@ -1,8 +1,8 @@
 # Sessions 2 to 5 - `bike_price_api` repository folder
 
-This folder is the `bike_price_api` repository: Session 2 (saving & loading models), Session 3 (Flask prediction API) and Session 4 (FastAPI + Postman) and Session 5 (Streamlit cloud deployment) all live here, because the APIs load `models/bike_price_v1.joblib` from Session 2.
+This folder is the `bike_price_api` repository: Session 2 (saving & loading models), Session 3 (Flask prediction API), Session 4 (FastAPI + Postman) and Session 5 (Streamlit cloud deployment) all live here, because the APIs load `models/bike_price_v1.joblib` from Session 2.
 
-Fictional dealer **Sabarmati Motors, Ahmedabad**: predict used two-wheeler prices. Both notebooks are already run (Restart & Run All) with outputs saved.
+Fictional dealer **Sabarmati Motors, Ahmedabad**: predict used two-wheeler prices. Both notebooks are already run (Restart & Run All) with outputs saved. The Session 2 section is below the Session 3 to 5 sections.
 
 ## Files
 | File | What it is |
