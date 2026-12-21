@@ -1,0 +1,20 @@
+CALCULATOR TOOL
+input: {'a': 40, 'b': 1500, 'operation': 'multiply'}
+result: 60000.0
+
+input: {'a': 60000, 'b': 12500, 'operation': 'add'}
+result: 72500.0
+
+input: {'a': 25, 'b': 1800, 'operation': 'multiply'}
+result: 45000.0
+
+RULE_LOOKUP TOOL
+input: 'parking'
+result: parking: Each flat gets one reserved parking slot. A second vehicle needs written approval from the committee and costs Rs 500 per month.
+visitor parking: Visitor vehicles may park in the guest bay for up to 4 hours. Overnight guest parking needs a gate pass.
+
+input: 'water'
+result: water: Water supply runs 6-9 AM and 6-8 PM. Tank cleaning is done on the first Sunday of every month.
+
+input: 'pets'
+result: pets: Pets must be vaccinated and kept on a leash in common areas. Owners must clean up after their pets.
