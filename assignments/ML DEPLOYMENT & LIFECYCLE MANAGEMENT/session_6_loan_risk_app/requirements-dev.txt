@@ -1,0 +1,6 @@
+# extra packages for api.py, the notebook and the tests (not needed on Streamlit Cloud)
+-r requirements.txt
+fastapi
+uvicorn
+httpx
+jupyter
