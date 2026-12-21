@@ -1,4 +1,4 @@
-# Sessions 2 to 5 - `bike_price_api` repository folder
+# Sessions 2 to 5 - `bike_price_api` repository
 
 This folder is the `bike_price_api` repository: Session 2 (saving & loading models), Session 3 (Flask prediction API), Session 4 (FastAPI + Postman) and Session 5 (Streamlit cloud deployment) all live here, because the APIs load `models/bike_price_v1.joblib` from Session 2.
 
