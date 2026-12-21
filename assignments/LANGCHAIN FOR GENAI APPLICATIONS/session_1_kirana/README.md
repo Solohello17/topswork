@@ -9,7 +9,7 @@
 ## Files to produce
 - [x] `kirana_direct_call.py` (written; run it to generate `direct_outputs.txt`)
 - [ ] `direct_outputs.txt`
-- [ ] `kirana_chain.ipynb`
-- [ ] `prompt_preview.txt`
+- [x] `kirana_chain.ipynb` (task 2 done; tasks 3-4 will extend it)
+- [x] `prompt_preview.txt`
 - [ ] `chain_outputs.txt`
 - [ ] `kirana_labels.csv`

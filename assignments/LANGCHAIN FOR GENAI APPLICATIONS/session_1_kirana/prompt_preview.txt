@@ -1,0 +1,60 @@
+--- Prompt 1 ---
+Write a shelf description of at most 20 words for this kirana product in a Friendly tone.
+Product: Sunrise Basmati Rice
+Price: Rs 185
+Pack size: 1 kg
+
+--- Prompt 2 ---
+Write a shelf description of at most 20 words for this kirana product in a Friendly tone.
+Product: Gopal Toor Dal
+Price: Rs 142
+Pack size: 500 g
+
+--- Prompt 3 ---
+Write a shelf description of at most 20 words for this kirana product in a Friendly tone.
+Product: Annapurna Whole Wheat Atta
+Price: Rs 260
+Pack size: 5 kg
+
+--- Prompt 4 ---
+Write a shelf description of at most 20 words for this kirana product in a Friendly tone.
+Product: Kesari Masala Chai
+Price: Rs 95
+Pack size: 250 g
+
+--- Prompt 5 ---
+Write a shelf description of at most 20 words for this kirana product in a Friendly tone.
+Product: Pahadi Groundnut Oil
+Price: Rs 210
+Pack size: 1 litre
+
+--- Prompt 6 ---
+Write a shelf description of at most 20 words for this kirana product in a Formal tone.
+Product: Sunrise Basmati Rice
+Price: Rs 185
+Pack size: 1 kg
+
+--- Prompt 7 ---
+Write a shelf description of at most 20 words for this kirana product in a Formal tone.
+Product: Gopal Toor Dal
+Price: Rs 142
+Pack size: 500 g
+
+--- Prompt 8 ---
+Write a shelf description of at most 20 words for this kirana product in a Formal tone.
+Product: Annapurna Whole Wheat Atta
+Price: Rs 260
+Pack size: 5 kg
+
+--- Prompt 9 ---
+Write a shelf description of at most 20 words for this kirana product in a Formal tone.
+Product: Kesari Masala Chai
+Price: Rs 95
+Pack size: 250 g
+
+--- Prompt 10 ---
+Write a shelf description of at most 20 words for this kirana product in a Formal tone.
+Product: Pahadi Groundnut Oil
+Price: Rs 210
+Pack size: 1 litre
+
