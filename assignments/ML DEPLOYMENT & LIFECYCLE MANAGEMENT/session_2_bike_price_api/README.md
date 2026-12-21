@@ -1,6 +1,6 @@
-# Sessions 2 and 3 - `bike_price_api` repository folder
+# Sessions 2, 3 and 4 - `bike_price_api` repository folder
 
-This folder is the `bike_price_api` repository: Session 2 (saving & loading models) and Session 3 (Flask prediction API) both live here, because Session 3's `app.py` loads `models/bike_price_v1.joblib` from Session 2.
+This folder is the `bike_price_api` repository: Session 2 (saving & loading models), Session 3 (Flask prediction API) and Session 4 (FastAPI + Postman) all live here, because the APIs load `models/bike_price_v1.joblib` from Session 2.
 
 Fictional dealer **Sabarmati Motors, Ahmedabad**: predict used two-wheeler prices. Both notebooks are already run (Restart & Run All) with outputs saved.
 
@@ -27,6 +27,18 @@ Fictional dealer **Sabarmati Motors, Ahmedabad**: predict used two-wheeler price
 - `/predict_batch` takes a JSON list of 1 to 100 listings and returns `predicted_prices_inr` in the same order; an empty list, more than 100 items, or any bad item gives 400.
 - Run locally: `python app.py`, then open http://127.0.0.1:5000/health (`{"status": "ok", "model_version": "v1"}`).
 
+## Session 4 - FastAPI + Postman Testing
+| File | What it is |
+|---|---|
+| `fastapi_app.py` | FastAPI app: Pydantic `BikeListing` (age_years 0 to 30, km_driven >= 0, engine_cc 70 to 500, owner_count 1 to 5, brand_tier 1 to 3, set with `Field(ge=, le=)`), `GET /health`, `POST /predict` using `models/bike_price_v1.joblib` |
+| `test_fastapi_app.py` | checks with `TestClient`, including that the price equals the Flask API's price for 4, 32000, 150, 1, 2 (Rs 51,398 in both) |
+| `bike_price_api.postman_collection.json` | Postman collection `bike_price_api`: GET `/health`, two valid POST `/predict`, and an `error_cases` folder (wrong path 404, GET `/predict` 405, missing `engine_cc` 422, `km_driven` 'abc' 422), each with `pm.test` scripts |
+
+- A custom handler for `RequestValidationError` makes every 422 return `{"error": "invalid_input", "fields": [...]}` with the names of the bad fields (`err["loc"][-1]`). The two 422 Postman requests check `error` equals `invalid_input` and that `fields` names the bad field.
+- Run: `uvicorn fastapi_app:app --reload --port 8000`, then http://127.0.0.1:8000/docs and try 4, 32000, 150, 1, 2.
+- Postman: import `bike_price_api.postman_collection.json` (base URL is the collection variable `base_url`, default `http://127.0.0.1:8000`). I ran this collection against the live server with Newman (Postman's command-line runner): 7 requests, 13 assertions, 0 failed.
+- **Still to do by you in Postman:** run the collection and the `error_cases` folder in the Collection Runner, save the screenshot as `postman_error_cases.png`, and re-export the collection if you want your own export in the repo.
+
 ## Session 2 results from the saved run
 | | v1 (100 trees, depth 8) | v2 (200 trees, depth 12) |
 |---|---|---|
@@ -45,6 +57,8 @@ jupyter notebook bike_price_model.ipynb      # Restart & Run All, creates everyt
 jupyter notebook bike_load_check.ipynb       # then this one
 python test_flask_api.py > flask_test_log.txt   # Session 3 tests
 python app.py                                 # Session 3 server on port 5000
+python test_fastapi_app.py                    # Session 4 checks
+uvicorn fastapi_app:app --reload --port 8000  # Session 4 server
 ```
 
 Only load pickle/joblib files you trust, and use the same scikit-learn version that saved them. Submit this folder as the GitHub repository `bike_price_api` (both notebooks, `models/` and the CSV files).
