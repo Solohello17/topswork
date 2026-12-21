@@ -1,9 +1,4 @@
-numpy
+streamlit
 pandas
-scikit-learn
 joblib
-flask
-fastapi
-uvicorn
-httpx
-jupyter
+scikit-learn==1.10.0

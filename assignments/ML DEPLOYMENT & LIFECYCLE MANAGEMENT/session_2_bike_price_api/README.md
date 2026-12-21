@@ -1,6 +1,6 @@
-# Sessions 2, 3 and 4 - `bike_price_api` repository folder
+# Sessions 2 to 5 - `bike_price_api` repository folder
 
-This folder is the `bike_price_api` repository: Session 2 (saving & loading models), Session 3 (Flask prediction API) and Session 4 (FastAPI + Postman) all live here, because the APIs load `models/bike_price_v1.joblib` from Session 2.
+This folder is the `bike_price_api` repository: Session 2 (saving & loading models), Session 3 (Flask prediction API) and Session 4 (FastAPI + Postman) and Session 5 (Streamlit cloud deployment) all live here, because the APIs load `models/bike_price_v1.joblib` from Session 2.
 
 Fictional dealer **Sabarmati Motors, Ahmedabad**: predict used two-wheeler prices. Both notebooks are already run (Restart & Run All) with outputs saved.
 
@@ -39,6 +39,25 @@ Fictional dealer **Sabarmati Motors, Ahmedabad**: predict used two-wheeler price
 - Postman: import `bike_price_api.postman_collection.json` (base URL is the collection variable `base_url`, default `http://127.0.0.1:8000`). I ran this collection against the live server with Newman (Postman's command-line runner): 7 requests, 13 assertions, 0 failed.
 - **Still to do by you in Postman:** run the collection and the `error_cases` folder in the Collection Runner, save the screenshot as `postman_error_cases.png`, and re-export the collection if you want your own export in the repo.
 
+## Session 5 - Cloud Deployment
+| File | What it is |
+|---|---|
+| `streamlit_app.py` | Streamlit app: loads `models/bike_price_v1.joblib` once with `st.cache_resource`, five number inputs, a Predict button and `st.metric` for the price. Loads the model file directly (no Flask/FastAPI call). |
+| `requirements.txt` | only what the app needs: `streamlit`, `pandas`, `joblib`, `scikit-learn==1.10.0` (the version the model was trained with) |
+| `requirements-dev.txt` | everything else for the notebooks, Flask, FastAPI and tests |
+| `deploy_test_log.txt` | proof that the app runs from a fresh `python -m venv deploy_test_env` using only `requirements.txt` |
+| `.gitignore` | includes `deploy_test_env/` |
+| `hf_space/README.md` | the Hugging Face Space's own README with the `sdk: streamlit` / `app_file: streamlit_app.py` header |
+
+- Run locally: `streamlit run streamlit_app.py`. Input 4, 32000, 150, 1, 2 shows Rs 51,398, the same as the Flask and FastAPI APIs (checked with Streamlit's `AppTest`).
+- Fresh-environment test (also saved in `deploy_test_log.txt`): `python -m venv deploy_test_env`, install only from `requirements.txt`, launch the app inside it. It started, `/_stcore/health` returned `ok`, and Predict showed Rs 51,398.
+
+## Live demo (Streamlit)
+URL: _not deployed yet. Deploy `streamlit_app.py` from the public `bike_price_api` repository on Streamlit Community Cloud (free plan), then paste the URL here._
+
+## Live demo (Hugging Face)
+URL: _not deployed yet. Create the free public Space `bike_price_space` (Streamlit SDK), upload the files listed in `hf_space/README.md`, then paste the Space URL here._
+
 ## Session 2 results from the saved run
 | | v1 (100 trees, depth 8) | v2 (200 trees, depth 12) |
 |---|---|---|
@@ -52,12 +71,13 @@ Fictional dealer **Sabarmati Motors, Ahmedabad**: predict used two-wheeler price
 
 ## Run
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 jupyter notebook bike_price_model.ipynb      # Restart & Run All, creates everything
 jupyter notebook bike_load_check.ipynb       # then this one
 python test_flask_api.py > flask_test_log.txt   # Session 3 tests
 python app.py                                 # Session 3 server on port 5000
 python test_fastapi_app.py                    # Session 4 checks
+streamlit run streamlit_app.py                # Session 5 app
 uvicorn fastapi_app:app --reload --port 8000  # Session 4 server
 ```
 

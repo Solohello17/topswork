@@ -8,7 +8,7 @@ Module assignment: six sessions, one folder each.
 | 2 | Saving & Loading Models | `session_2_bike_price_api/` | Done (run, outputs saved) |
 | 3 | Flask Prediction API | `session_3_flask_prediction_api/` | Done (files in `session_2_bike_price_api/`, tests pass) |
 | 4 | FastAPI + Postman Testing | `session_4_fastapi_postman/` | Code + collection done (files in `session_2_bike_price_api/`); Postman screenshot is yours |
-| 5 | Cloud Deployment | `session_5_cloud_deployment/` | Pending |
+| 5 | Cloud Deployment | `session_5_cloud_deployment/` | App + requirements done and tested (files in `session_2_bike_price_api/`); the two deployments are yours |
 | 6 | Final End-to-End Project | `session_6_final_project/` | Pending |
 
 Each session's task list will be added to its own README. Never commit API keys or secrets.

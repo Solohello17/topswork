@@ -1,0 +1,13 @@
+# Fresh virtual environment test (Session 5, Task 2)
+created deploy_test_env with python -m venv
+
+--- installed (top-level packages only, requirements.txt listed streamlit, pandas, joblib, scikit-learn==1.10.0):
+joblib                    1.6.0
+pandas                    3.1.2
+scikit-learn              1.10.0
+streamlit                 1.68.0
+--- launch the app inside the venv
+health endpoint: ok
+--- click Predict inside the venv (4, 32000, 150, 1, 2):
+metric shown: Rs 51,398 | exceptions: []
+server stopped
