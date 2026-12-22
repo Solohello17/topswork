@@ -1,0 +1,5 @@
+Rows: 200  train: 160  test: 40
+Test RMSE: 3.21 minutes
+Model saved to delivery_model.joblib (0.86 KB)
+Original: 37.5985  Reloaded: 37.5985
+PASS

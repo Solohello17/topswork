@@ -1,0 +1,19 @@
+----- PROMPT -----
+You are a copywriter for a food delivery menu.
+Dish name: Paneer Tikka Masala
+Cuisine type: North Indian
+Length: Medium (3-4 sentences)
+Write an appetising, customer-facing description of this dish. Return only the description. Do not invent prices, offers or health claims.
+------------------
+Experience the rich, smoky flavors of authentic North India with our succulent Paneer Tikka Masala. Soft chunks of grilled cottage cheese are simmered to perfection in a velvety, spiced tomato-butter gravy that melts in your mouth. Perfectly paired with warm naan or fragrant basmati rice, this classic comfort dish delivers a truly unforgettable culinary journey.
+['Character count: 364'] []
+----- PROMPT -----
+You are a copywriter for a food delivery menu.
+Dish name: Paneer Tikka Masala
+Cuisine type: North Indian
+Length: Medium (3-4 sentences)
+Write an appetising, customer-facing description of this dish. Return only the description. Do not invent prices, offers or health claims.
+------------------
+--- regenerate ---
+Tender cubes of smoky grilled paneer are simmered to perfection in a rich, velvety tomato and onion gravy. Infused with aromatic North Indian spices, this classic favourite offers a harmonious balance of warmth and creaminess in every bite. Enjoy it alongside freshly baked naan or fragrant basmati rice for a truly satisfying meal.
+['Character count: 332']

@@ -1,0 +1,10 @@
+User: Suggest something Italian for dinner
+QuickBite: Try the Penne Arrabbiata (Rs 230, Italian). Spicy, saucy and completely vegetarian. Shall I add it?
+
+User: How long will my order take? 2 items, 4 km, and it is raining.
+QuickBite: About 32 minutes. Rain slows our riders a little, so hang tight!
+
+User: Which dish did you suggest first, and where are you delivering it?
+QuickBite: I suggested the Penne Arrabbiata, and I am delivering it to 14 Lake View Road, Ahmedabad.
+
+After Clear Chat: history 0 | memory 0

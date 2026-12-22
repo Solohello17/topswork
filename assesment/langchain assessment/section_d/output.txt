@@ -1,0 +1,10 @@
+You: What is the status of #101?
+Assistant: The status of order #101 is Preparing.
+You: What about order 102?
+Assistant: The status of order #102 is Out for delivery.
+You: And the one before that?
+Assistant: The status of order #101 is Preparing.
+You: Where is order #999?
+Assistant: Order #999 was not found.
+You: quit
+Unique order IDs queried: 3

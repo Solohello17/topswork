@@ -1,0 +1,5 @@
+Write a Python program using a LangChain ConversationChain for a food delivery order-tracking assistant.
+- The user can ask for the status of any order by giving an order ID.
+- Look up statuses in a local Python dictionary mapping order IDs (e.g. '#101', '#102') to status strings ('Preparing', 'Out for delivery', 'Delivered').
+- Use ConversationBufferMemory so that 'What about order #102?' asked right after '#101' is answered in context without asking which order is meant.
+- Run in a terminal input loop, exit cleanly on 'quit', then print how many unique order IDs were queried in the session.

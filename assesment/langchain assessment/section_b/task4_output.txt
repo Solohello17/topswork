@@ -1,0 +1,29 @@
+User: Hi, my address is 14 Lake View Road, Satellite, Ahmedabad.
+QuickBite: Hi! Got it—14 Lake View Road, Satellite, Ahmedabad. What are you craving today?
+
+User: I am vegetarian.
+QuickBite: Got it! I've noted that you're vegetarian. What would you like to order today for your place at 14 Lake View Road, Satellite, Ahmedabad?
+
+User: Can you recommend something for dinner?
+QuickBite: For dinner at 14 Lake View Road, I'd love to recommend a cheesy Margherita pizza or a rich Paneer Tikka Masala with garlic naan—all 100% vegetarian! What sounds best to you?
+
+User: Where will you deliver it, and does it fit my diet?
+QuickBite: I'll be delivering your order right to 14 Lake View Road, Satellite, Ahmedabad! And yes, everything I recommended is 100% vegetarian, so it fits your diet perfectly. Shall I lock in one of those for you?
+
+User: Unrelated question: what is the capital of Japan?
+QuickBite: The capital of Japan is Tokyo! Ready to get that delicious vegetarian dinner ordered to 14 Lake View Road?
+
+User: exit
+
+Total turns: 5
+----- Memory buffer -----
+Human: Hi, my address is 14 Lake View Road, Satellite, Ahmedabad.
+AI: Hi! Got it—14 Lake View Road, Satellite, Ahmedabad. What are you craving today?
+Human: I am vegetarian.
+AI: Got it! I've noted that you're vegetarian. What would you like to order today for your place at 14 Lake View Road, Satellite, Ahmedabad?
+Human: Can you recommend something for dinner?
+AI: For dinner at 14 Lake View Road, I'd love to recommend a cheesy Margherita pizza or a rich Paneer Tikka Masala with garlic naan—all 100% vegetarian! What sounds best to you?
+Human: Where will you deliver it, and does it fit my diet?
+AI: I'll be delivering your order right to 14 Lake View Road, Satellite, Ahmedabad! And yes, everything I recommended is 100% vegetarian, so it fits your diet perfectly. Shall I lock in one of those for you?
+Human: Unrelated question: what is the capital of Japan?
+AI: The capital of Japan is Tokyo! Ready to get that delicious vegetarian dinner ordered to 14 Lake View Road?

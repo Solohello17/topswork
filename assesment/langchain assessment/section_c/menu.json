@@ -1,0 +1,14 @@
+[
+  {"name": "Paneer Tikka Masala", "cuisine": "North Indian", "price": 260, "veg": true},
+  {"name": "Dal Makhani", "cuisine": "North Indian", "price": 220, "veg": true},
+  {"name": "Butter Chicken", "cuisine": "North Indian", "price": 320, "veg": false},
+  {"name": "Masala Dosa", "cuisine": "South Indian", "price": 140, "veg": true},
+  {"name": "Idli Sambar", "cuisine": "South Indian", "price": 100, "veg": true},
+  {"name": "Chicken Chettinad", "cuisine": "South Indian", "price": 300, "veg": false},
+  {"name": "Veg Hakka Noodles", "cuisine": "Chinese", "price": 180, "veg": true},
+  {"name": "Chilli Chicken", "cuisine": "Chinese", "price": 270, "veg": false},
+  {"name": "Margherita Pizza", "cuisine": "Italian", "price": 240, "veg": true},
+  {"name": "Penne Arrabbiata", "cuisine": "Italian", "price": 230, "veg": true},
+  {"name": "Chicken Alfredo Pasta", "cuisine": "Italian", "price": 310, "veg": false},
+  {"name": "Veg Burrito Bowl", "cuisine": "Mexican", "price": 250, "veg": true}
+]

@@ -1,0 +1,13 @@
+scikit-learn
+joblib
+pandas
+numpy
+flask
+streamlit
+requests
+openai
+python-dotenv
+langchain
+langchain-classic
+langchain-openai
+langchain-google-genai

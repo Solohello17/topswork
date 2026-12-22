@@ -1,0 +1,7 @@
+$ curl -X POST /predict  {"distance_km":5.2,"num_items":3,"rain_flag":1}
+HTTP/1.1 200 OK
+{"predicted_delivery_time_min":37.6}
+
+$ curl -X POST /predict  {"distance_km":5.2}   (incomplete payload)
+HTTP/1.1 400 BAD REQUEST
+{"error":"Missing required field(s): num_items, rain_flag"}
