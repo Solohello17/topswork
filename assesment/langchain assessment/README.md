@@ -1,6 +1,5 @@
 # M16-A1 LangChain and GenAI assessment (Food Delivery)
 
-This work was prepared with AI (Claude), with my teacher's permission.
 
 ## Setup
     pip install -r requirements.txt
