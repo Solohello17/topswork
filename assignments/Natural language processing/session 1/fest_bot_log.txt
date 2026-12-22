@@ -1,0 +1,42 @@
+Spandan fest help-desk bot - test log
+========================================
+
+Q: Fest kab shuru hoga?
+   translated: fest when start will
+   intent: timing
+A: Spandan runs 9 AM to 9 PM from Thursday to Saturday. The opening ceremony is at 10 AM on Thursday.
+
+Q: Ticket ketla ma che?
+   translated: ticket how much in is
+   intent: ticket price
+A: A day pass is Rs 150 and the 3-day pass is Rs 350. Students of our college enter free with an ID card.
+
+Q: Fest kahan hai?
+   translated: fest where is
+   intent: venue
+A: The fest is held on the main college campus, Navrangpura. Enter through Gate 2 near the auditorium.
+
+Q: Registration kaise karu?
+   translated: registration how do
+   intent: registration
+A: Register at the desk near the main gate or on the college website. Bring your college ID card.
+
+Q: Nondhani mate form kya che?
+   translated: registration for form what is
+   intent: registration
+A: Register at the desk near the main gate or on the college website. Bring your college ID card.
+
+Q: Entry ki kimat kitna hai?
+   translated: entry of price how much is
+   intent: ticket price
+A: A day pass is Rs 150 and the 3-day pass is Rs 350. Students of our college enter free with an ID card.
+
+Q: What time does the fest start?
+   translated: what time does the fest start
+   intent: timing
+A: Spandan runs 9 AM to 9 PM from Thursday to Saturday. The opening ceremony is at 10 AM on Thursday.
+
+Q: Is there parking space for cars?
+   translated: is there parking space for cars
+   intent: unknown
+A: Sorry, I did not understand. You can ask me about timing, ticket price, venue or registration.

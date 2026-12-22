@@ -1,0 +1,13 @@
+sentence,true_label,logistic_regression,huggingface
+The food was not bad at all.,positive,negative,positive
+I cannot say I was disappointed with the chaat.,positive,positive,negative
+"Not the worst pani puri, actually quite enjoyable.",positive,negative,positive
+The chutney was great but the service ruined the whole evening.,negative,positive,negative
+"Slow service, yet the dabeli was so good that I forgave everything.",positive,negative,positive
+"The stall looks lovely, the food does not taste like it.",negative,positive,negative
+"Oh wonderful, only a forty minute wait for a cold samosa.",negative,negative,positive
+"Great, another stomach ache, exactly what I wanted today.",negative,negative,positive
+I just love paying double for half a plate.,negative,positive,positive
+Never had a bad meal here.,positive,negative,positive
+"It is not good, and it is not cheap either.",negative,negative,negative
+"Hardly any flavour, barely warm.",negative,positive,negative

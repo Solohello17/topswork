@@ -1,0 +1,61 @@
+review_id,text,label,predicted_label,score
+1,The pani puri here is AMAZING!!! Crisp puris and spicy water.,positive,positive,0.9999
+2,"Loved the sev puri, the chutney was fresh and tangy.",positive,positive,0.9997
+3,"Best dabeli in Ahmedabad, I have visited 3 times this month.",positive,positive,0.9995
+4,"Delicious ragda pattice, the owner was very friendly and polite.",positive,positive,0.9999
+5,"Great taste and very reasonable prices, only 40 rupees for a plate!",positive,positive,0.9943
+6,The bhel was tasty and the portions were generous.,positive,positive,0.9999
+7,"Super clean stall, and the staff served us quickly.",positive,positive,0.9729
+8,Tasted the aloo tikki chaat and it was heavenly!!!,positive,positive,0.9997
+9,Fresh ingredients and an authentic flavour that reminds me of home.,positive,positive,0.9999
+10,"The dahi puri melted in my mouth, will definitely come back.",positive,positive,0.998
+11,"Amazing sandwiches, the green chutney is the real star.",positive,positive,0.9999
+12,"Lovely evening snack, the masala chai was perfect too.",positive,positive,0.9999
+13,"Quick service even on a busy Sunday, tastes wonderful.",positive,positive,0.9998
+14,I ordered 2 plates of samosa chaat and finished both happily.,positive,positive,0.9992
+15,Great value for money and lovely smiling service.,positive,positive,0.9999
+16,"The kachori was hot, crispy and full of flavour.",positive,positive,0.9998
+17,"Tangy, spicy and sweet in perfect balance, my favourite chaat stall!!!",positive,positive,0.9998
+18,"They use clean oil and fresh vegetables, I really enjoyed it.",positive,positive,0.9999
+19,"Everything we tasted was delightful, highly recommended.",positive,positive,0.9999
+20,The jalebi was freshly fried and tasted divine.,positive,positive,0.9996
+21,"Excellent pav bhaji with lots of butter, we loved it.",positive,positive,0.9999
+22,"Friendly vendor who explained every dish, the food was superb.",positive,positive,0.9999
+23,"Perfectly cooked, flavourful and satisfying, five stars from me.",positive,positive,0.9999
+24,My kids loved the cheese sandwich and asked for more.,positive,positive,0.9949
+25,The chaat is so good that we visited twice in one week.,positive,positive,0.9999
+26,"Crispy papdi, cool curd and sweet chutney, just wonderful.",positive,positive,0.9999
+27,"Stall looks neat and the vendor wears gloves, good hygiene.",positive,positive,0.9671
+28,"Such an enjoyable experience, every bite was fresh and tasty.",positive,positive,0.9999
+29,"The best street food I have eaten in Law Garden, no doubt.",positive,positive,0.9995
+30,"Brilliant flavours and warm service, I will recommend it to everyone.",positive,positive,0.9999
+31,The pani puri was soggy and the water tasted awful!!!,negative,negative,0.9997
+32,"Very dirty stall, flies everywhere, I felt sick after eating.",negative,negative,0.9995
+33,"Waited 45 minutes for one plate, terrible service.",negative,negative,0.9971
+34,"Overpriced for such small portions, 120 rupees for a tiny plate.",negative,negative,0.9958
+35,The chutney was stale and smelled bad.,negative,negative,0.9998
+36,"Not good at all, the sev puri was cold and tasteless.",negative,negative,0.9998
+37,The vendor was rude and refused to give change.,negative,negative,0.9951
+38,"Oil tasted old and burnt, never coming back.",negative,negative,0.998
+39,"Disappointing bhel, too much salt and no crunch.",negative,negative,0.9997
+40,"I got a stomach ache after eating the dahi puri, avoid this place!!!",negative,negative,0.9991
+41,The samosas were greasy and not fresh.,negative,negative,0.9997
+42,"Plates were not washed properly, very unhygienic.",negative,negative,0.9998
+43,"Horrible experience, the chai was lukewarm and bitter.",negative,negative,0.9997
+44,The stall is always overcrowded and the staff ignores customers.,negative,negative,0.9996
+45,"Tasteless food and dishonest pricing, they charged 2 times the menu rate.",negative,negative,0.9992
+46,"Pav was hard and the bhaji was cold, what a waste of money.",negative,negative,0.9998
+47,"Worst chaat ever, it was sour and watery!!!",negative,negative,0.9996
+48,"No hygiene at all, the cook handled cash and food together.",negative,negative,0.9976
+49,"The kachori was raw inside, really bad quality.",negative,negative,0.9998
+50,"Never again, they served me the wrong order twice.",negative,negative,0.9895
+51,"Boring flavours and stale papdi, not worth the price.",negative,negative,0.9998
+52,"Smelly dustbin right next to the stall, put me off completely.",negative,negative,0.998
+53,The service was slow and the vendor argued with us.,negative,negative,0.9996
+54,"Too oily, too spicy and way too expensive.",negative,negative,0.9987
+55,"Poor quality ingredients, the potatoes tasted rotten.",negative,negative,0.9998
+56,"Not recommended, the dabeli was dry and the bun was stale.",negative,negative,0.9998
+57,"I found a hair in my sandwich, disgusting!",negative,negative,0.9993
+58,"Long waiting and cold food, I regret coming here on Saturday.",negative,negative,0.9969
+59,"The jalebi was chewy and not fresh, big disappointment.",negative,negative,0.9997
+60,"Dirty cups, rude staff and no apologies, never going back.",negative,negative,0.9971

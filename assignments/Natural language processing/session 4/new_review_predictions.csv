@@ -1,0 +1,7 @@
+review,predicted_label,probability,expected
+"The chaat was fresh, crispy and absolutely delicious!",positive,0.7167767854637327,positive
+Lovely tangy chutney and very friendly service.,positive,0.6834667098018893,positive
+"Great pav bhaji, I will come back next week.",negative,0.520183309565112,positive
+"Not good, the samosa was oily and cold.",negative,0.635598091400298,negative
+The stall was dirty and the vendor was rude.,negative,0.590792763734105,negative
+"Terrible waiting time and stale food, never again.",negative,0.6639486733018604,negative

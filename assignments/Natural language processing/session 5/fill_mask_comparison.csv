@@ -1,0 +1,31 @@
+model,parameters,sentence,rank,prediction,score
+distilbert-base-uncased,66985530,The pani puri at the Ahmedabad stall was very [MASK].,1,popular,0.2071
+distilbert-base-uncased,66985530,The pani puri at the Ahmedabad stall was very [MASK].,2,rare,0.0387
+distilbert-base-uncased,66985530,The pani puri at the Ahmedabad stall was very [MASK].,3,successful,0.0343
+distilbert-base-uncased,66985530,"We waited a long time, and the vendor was [MASK].",1,gone,0.132
+distilbert-base-uncased,66985530,"We waited a long time, and the vendor was [MASK].",2,satisfied,0.112
+distilbert-base-uncased,66985530,"We waited a long time, and the vendor was [MASK].",3,dead,0.0418
+distilbert-base-uncased,66985530,The chutney tasted sweet and [MASK].,1,sour,0.4304
+distilbert-base-uncased,66985530,The chutney tasted sweet and [MASK].,2,salty,0.1308
+distilbert-base-uncased,66985530,The chutney tasted sweet and [MASK].,3,bitter,0.059
+distilbert-base-uncased,66985530,This food stall is famous for its [MASK].,1,sweets,0.0733
+distilbert-base-uncased,66985530,This food stall is famous for its [MASK].,2,cuisine,0.0516
+distilbert-base-uncased,66985530,This food stall is famous for its [MASK].,3,vegetables,0.0496
+distilbert-base-uncased,66985530,I ate a plate of hot [MASK] near Law Garden.,1,chocolate,0.2394
+distilbert-base-uncased,66985530,I ate a plate of hot [MASK] near Law Garden.,2,dogs,0.1567
+distilbert-base-uncased,66985530,I ate a plate of hot [MASK] near Law Garden.,3,coffee,0.0645
+bert-base-uncased,109514298,The pani puri at the Ahmedabad stall was very [MASK].,1,popular,0.4037
+bert-base-uncased,109514298,The pani puri at the Ahmedabad stall was very [MASK].,2,good,0.1355
+bert-base-uncased,109514298,The pani puri at the Ahmedabad stall was very [MASK].,3,successful,0.0949
+bert-base-uncased,109514298,"We waited a long time, and the vendor was [MASK].",1,gone,0.5382
+bert-base-uncased,109514298,"We waited a long time, and the vendor was [MASK].",2,right,0.0502
+bert-base-uncased,109514298,"We waited a long time, and the vendor was [MASK].",3,waiting,0.0501
+bert-base-uncased,109514298,The chutney tasted sweet and [MASK].,1,sour,0.2691
+bert-base-uncased,109514298,The chutney tasted sweet and [MASK].,2,delicious,0.1055
+bert-base-uncased,109514298,The chutney tasted sweet and [MASK].,3,sweet,0.0679
+bert-base-uncased,109514298,This food stall is famous for its [MASK].,1,food,0.2396
+bert-base-uncased,109514298,This food stall is famous for its [MASK].,2,vegetables,0.0958
+bert-base-uncased,109514298,This food stall is famous for its [MASK].,3,cuisine,0.0352
+bert-base-uncased,109514298,I ate a plate of hot [MASK] near Law Garden.,1,dogs,0.2337
+bert-base-uncased,109514298,I ate a plate of hot [MASK] near Law Garden.,2,chocolate,0.1767
+bert-base-uncased,109514298,I ate a plate of hot [MASK] near Law Garden.,3,dog,0.1092

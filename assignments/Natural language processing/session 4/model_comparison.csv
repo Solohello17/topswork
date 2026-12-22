@@ -1,0 +1,4 @@
+model,test_accuracy,test_f1,mean_accuracy_seeds_0_to_4
+NaiveBayes + counts,0.6,0.625,0.5199999999999999
+NaiveBayes + TF-IDF,0.6,0.625,0.5333333333333333
+LogisticRegression + TF-IDF,0.6,0.625,0.52

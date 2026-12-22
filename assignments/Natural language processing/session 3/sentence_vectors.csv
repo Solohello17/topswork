@@ -1,0 +1,6 @@
+sentence,nonzero_words_with_weights,ignored_words
+The engine needs a new clutch and the brakes are worn out.,engine=0.625; needs=0.647; new=0.437,3
+My doctor prescribed antibiotics for the infection.,antibiotics=0.645; doctor=0.490; infection=0.586,1
+The turbocharger on this hatchback gives surprisingly strong acceleration.,strong=1.000,5
+Regular exercise lowers blood pressure and helps the heart.,blood=0.396; heart=0.425; helps=0.489; pressure=0.468; regular=0.452,2
+The cardiologist suggested an angioplasty after the ECG results.,results=0.667; suggested=0.745,3

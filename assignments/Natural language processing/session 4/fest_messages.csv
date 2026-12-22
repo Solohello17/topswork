@@ -1,0 +1,61 @@
+text,is_spam,sentiment
+Congratulations! You won a free iPhone at Spandan fest. Click now to claim your prize!,1,
+"WIN cash prizes now! Limited offer, click the link to join the Spandan lucky draw.",1,
+"Free Spandan passes for the first 100 people, claim your voucher today!!",1,
+Urgent: claim your reward of 5000 rupees now. Click here.,1,
+Limited time offer: buy one fest ticket and get three free!,1,
+"You are the lucky winner of a Spandan gift hamper, click to claim.",1,
+"Get cheap Spandan merchandise, 90% discount only today, click now.",1,
+"Free cash bonus for every student who forwards this message, claim now.",1,
+"Congratulations, you have been selected for a free Goa trip, click the link.",1,
+"Win a free laptop in the Spandan online lottery, register now!!!",1,
+"Exclusive voucher worth 2000 rupees is waiting, click now to get your free gift.",1,
+"Hurry, last chance to claim your fest prize money before midnight.",1,
+"Earn cash from home, limited seats, click now to join.",1,
+"Spandan sponsor giveaway: free recharge for everyone, click to claim.",1,
+"Your mobile number won 10 lakh in the fest lottery, call now to claim the prize.",1,
+"Special offer: free entry plus free food coupons, click the link now.",1,
+"Dear student, claim your free Amazon voucher before the offer ends.",1,
+Congratulations winner! Collect your cash reward at the link below.,1,
+"Limited stock: cheap fest t-shirts at 80% discount, order now!",1,
+"Click now to win free tickets to the celebrity night, hurry.",1,
+"Free gift card for all Spandan volunteers, claim today.",1,
+"Final notice: your prize is waiting, click to claim your reward now.",1,
+"Get rich quick with this fest investment offer, join now, limited slots.",1,
+Win a free bike! Just click and enter your details now.,1,
+"You have been chosen for an exclusive cash prize, respond urgently.",1,
+"Buy fest passes at half price today only, huge discount, click here.",1,
+"FREE Spandan hoodie for the first 50 clickers, claim yours now!",1,
+"Lottery alert: you are our lucky winner, send your bank details to claim cash.",1,
+"Offer ends tonight: free coupons and gift vouchers, click the link.",1,
+"Hot deal! Free movie tickets for students, claim before it expires.",1,
+"The dance performance at Spandan was absolutely amazing, loved every minute.",0,positive
+"Great organisation this year, the volunteers were helpful and friendly.",0,positive
+"The food stalls were delicious and reasonably priced, I enjoyed the fest a lot.",0,positive
+"What a fantastic concert last night, the band was brilliant!",0,positive
+"Loved the tech quiz, the questions were fun and challenging.",0,positive
+"Spandan keeps getting better, the decorations looked wonderful.",0,positive
+"Thank you to the team for such a smooth registration process, very happy.",0,positive
+The rangoli competition was beautiful and the judges were kind.,0,positive
+"Best fest I have attended so far, the energy was incredible.",0,positive
+"The stand-up comedy night was hilarious, we laughed all evening.",0,positive
+The sound system was terrible and I could not hear the singers.,0,negative
+Very disappointed with the long queues at the entry gate.,0,negative
+"The food stalls ran out of everything by noon, poor planning.",0,negative
+"The schedule kept changing and nobody told us, really frustrating.",0,negative
+Parking was a mess and the volunteers were rude.,0,negative
+"The workshop started two hours late, what a waste of time.",0,negative
+"Washrooms were dirty and not maintained, very bad experience.",0,negative
+The ticket price was too high for such a boring event.,0,negative
+"Awful crowd management, I almost got hurt near the stage.",0,negative
+"The main stage show was cancelled without any announcement, upsetting.",0,negative
+The robotics workshop is scheduled in room 204 on Friday.,0,neutral
+Registration desk opens at nine in the morning near the main gate.,0,neutral
+The fest runs for three days starting from Thursday.,0,neutral
+Please bring your college ID card for entry.,0,neutral
+The quiz team has four members and one substitute.,0,neutral
+Results of the poster competition will be shared on the notice board.,0,neutral
+The cultural committee meeting is on Monday after lectures.,0,neutral
+Bus pickup points are listed on the college website.,0,neutral
+The photography contest theme is monsoon memories.,0,neutral
+Volunteers should report to the auditorium at eight.,0,neutral
