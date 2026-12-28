@@ -1,0 +1,4 @@
+The original used fixed Canny thresholds (100, 200), which found 0 edge pixels on test images with clearly visible shapes.
+I changed it to set the thresholds from each image using Otsu's method (high = Otsu value, low = half of it).
+On the same normal and darker test images it found 1042 and 1034 edge pixels, and a plain image still gave 0.
+I also made it read and save files in the program's folder, accept an image path, and check that saving worked.

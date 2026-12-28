@@ -1,0 +1,6 @@
+Write a Python + OpenCV program that reads a food image from disk, resizes it
+to 300x300, converts it to grayscale, applies a 5x5 Gaussian blur and runs
+Canny edge detection. Print the number of edge pixels using cv2.countNonZero().
+Show the original colour image and the edge map side by side in one window.
+Save the edge map as ai_edge_output.jpg and print a confirmation with the edge
+pixel count and filename.
