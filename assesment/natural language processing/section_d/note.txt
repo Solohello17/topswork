@@ -1,0 +1,4 @@
+The original predicted "Positive" even for an empty line and for gibberish such as "zzz qqq".
+I changed it to reject a review with no words from the training data and ask for it again.
+It also judged accuracy on one split of 5 test reviews, so I used 5-fold cross-validation (average 0.65).
+The accuracy is still low, mainly because there are only 20 training reviews.
