@@ -56,25 +56,27 @@ INSERT INTO conversions (user_id, campaign_id, conversion_time, revenue) VALUES
 
 
 --   Q1. Open rate for each campaign
-  
-SELECT c.campaign_id, 
+--   There is no table for sent emails, so assume 10 emails were sent per campaign
+
+SELECT c.campaign_id,
        c.campaign_name,
-       COUNT(DISTINCT e.user_id) * 100.0 / COUNT(DISTINCT conv.user_id) AS open_rate
+       COUNT(DISTINCT e.user_id) * 100.0 / 10 AS open_rate
 FROM campaigns c
 LEFT JOIN email_opens e ON c.campaign_id = e.campaign_id
-LEFT JOIN conversions conv ON c.campaign_id = conv.campaign_id
 GROUP BY c.campaign_id, c.campaign_name;
 
 
 
--- Q2. Conversion rate per campaign
+-- Q2. Conversion rate per campaign (users who opened and then converted)
 
-SELECT c.campaign_id, 
+SELECT c.campaign_id,
        c.campaign_name,
        COUNT(DISTINCT conv.user_id) * 100.0 / COUNT(DISTINCT eo.user_id) AS conversion_rate
 FROM campaigns c
 LEFT JOIN email_opens eo ON c.campaign_id = eo.campaign_id
-LEFT JOIN conversions conv ON c.campaign_id = conv.campaign_id
+LEFT JOIN conversions conv
+       ON eo.campaign_id = conv.campaign_id
+      AND eo.user_id = conv.user_id
 GROUP BY c.campaign_id, c.campaign_name;
 
 
@@ -93,7 +95,7 @@ GROUP BY c.campaign_id, c.campaign_name;
 
 SELECT c.campaign_id, 
        c.campaign_name,
-       SUM(conv.revenue) / 1000 AS ROI
+       (SUM(conv.revenue) - 1000) * 100.0 / 1000 AS ROI
 FROM campaigns c
 LEFT JOIN conversions conv ON c.campaign_id = conv.campaign_id
 GROUP BY c.campaign_id, c.campaign_name
@@ -106,7 +108,9 @@ LIMIT 1;
    
 SELECT c.campaign_id,
        c.campaign_name,
-       COUNT(DISTINCT eo.user_id) - COUNT(DISTINCT conv.user_id) AS drop_off_users
+       COUNT(DISTINCT eo.user_id) - COUNT(DISTINCT conv.user_id) AS drop_off_users,
+       (COUNT(DISTINCT eo.user_id) - COUNT(DISTINCT conv.user_id)) * 100.0
+           / COUNT(DISTINCT eo.user_id) AS drop_off_rate
 FROM campaigns c
 LEFT JOIN email_opens eo ON c.campaign_id = eo.campaign_id
 LEFT JOIN conversions conv 
@@ -163,8 +167,8 @@ JOIN conversions conv
      ON eo.user_id = conv.user_id 
     AND eo.campaign_id = conv.campaign_id
 GROUP BY c.campaign_id, c.campaign_name
-ORDER BY fastest_conversion_minutes ASC
-LIMIT 1;
+ORDER BY fastest_conversion_minutes ASC;
+-- LIMIT 1 is not used because all campaigns are tied
 
 
 

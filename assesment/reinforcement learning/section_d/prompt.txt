@@ -1,0 +1,5 @@
+Write a simple Python program that simulates one food delivery RL episode.
+The agent takes a sequence of actions and collects rewards. Track the agent's
+state (location, reward, step count) and update it after every action. Print a
+log for each step with the action, its reward and the running total, then a
+final summary with total reward and total steps.
