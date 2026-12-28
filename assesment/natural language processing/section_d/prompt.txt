@@ -1,0 +1,5 @@
+Write a Python program that takes a list of food delivery customer reviews,
+preprocesses each one using tokenisation, stopword removal and stemming, builds
+a TF-IDF matrix and trains a Logistic Regression model to classify reviews as
+Positive or Negative. Print the accuracy on a test split, then ask the user for
+three new reviews and predict their sentiment.
